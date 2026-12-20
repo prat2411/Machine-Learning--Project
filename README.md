@@ -10,6 +10,7 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Regression | [Polynomial regression](regression/polynomial-regression) | Salary from position level with a degree-4 curve vs. a straight line |
 | Regression | [Support vector regression](regression/support-vector-regression) | Salary from position level with an RBF-kernel SVR |
 | Regression | [Decision tree regression](regression/decision-tree-regression) | Salary from position level with a single decision tree |
+| Regression | [Random forest regression](regression/random-forest-regression) | Salary from position level with an ensemble of 10 trees |
 
 More projects are being added one at a time.
 
