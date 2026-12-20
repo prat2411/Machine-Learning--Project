@@ -19,6 +19,8 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Classification | [Decision tree classification](classification/decision-tree-classification) | Same task with a decision tree (91% accuracy) |
 | Clustering | [K-means clustering](clustering/k-means-clustering) | Five mall customer segments by income and spending |
 | Clustering | [Hierarchical clustering](clustering/hierarchical-clustering) | The same segments found with a dendrogram and Ward linkage |
+| Association rules | [Apriori](association-rules/apriori) | Grocery products that are bought together, ranked by lift |
+| Association rules | [Eclat](association-rules/eclat) | The most frequent product pairs, ranked by support |
 
 More projects are being added one at a time.
 
