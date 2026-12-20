@@ -13,6 +13,7 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Regression | [Random forest regression](regression/random-forest-regression) | Salary from position level with an ensemble of 10 trees |
 | Classification | [Logistic regression](classification/logistic-regression) | Will a user buy after seeing an ad? (89% accuracy) |
 | Classification | [K-nearest neighbors](classification/k-nearest-neighbors) | Same ad-purchase task with KNN (93% accuracy) |
+| Classification | [Support vector machine](classification/support-vector-machine) | Same task with a linear SVM (90% accuracy) |
 
 More projects are being added one at a time.
 
