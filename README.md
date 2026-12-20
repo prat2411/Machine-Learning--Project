@@ -28,6 +28,8 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Dimensionality reduction | [Kernel PCA](dimensionality-reduction/kernel-pca) | Same wine task with RBF kernel PCA (100%) |
 | Model selection | [Grid search](model-selection-boosting/grid-search) | Tune an SVM with GridSearchCV and 10-fold cross-validation |
 | Boosting | [XGBoost](model-selection-boosting/xgboost) | Benign vs. malignant tumours (97.1% accuracy) |
+| NLP | [Review sentiment (bag of words)](natural-language-processing/bag-of-words-sentiment) | Positive vs. negative restaurant reviews with NLTK and naive Bayes (73%) |
+| Deep learning | [Artificial neural network](deep-learning/artificial-neural-network) | Bank customer churn with a Keras ANN (~86%) |
 
 More projects are being added one at a time.
 
