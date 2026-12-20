@@ -7,6 +7,7 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Topic | Project | What it does |
 |---|---|---|
 | Regression | [Linear regression](regression/linear-regression) | Salary from experience (simple) and startup profit from spending (multiple) |
+| Regression | [Polynomial regression](regression/polynomial-regression) | Salary from position level with a degree-4 curve vs. a straight line |
 
 More projects are being added one at a time.
 
