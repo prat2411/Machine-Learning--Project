@@ -21,6 +21,8 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Clustering | [Hierarchical clustering](clustering/hierarchical-clustering) | The same segments found with a dendrogram and Ward linkage |
 | Association rules | [Apriori](association-rules/apriori) | Grocery products that are bought together, ranked by lift |
 | Association rules | [Eclat](association-rules/eclat) | The most frequent product pairs, ranked by support |
+| Reinforcement learning | [Upper confidence bound](reinforcement-learning/upper-confidence-bound) | Picks the best of 10 ads from click feedback (2,178 clicks) |
+| Reinforcement learning | [Thompson sampling](reinforcement-learning/thompson-sampling) | Same ad problem with Bayesian sampling (about 2,600 clicks) |
 
 More projects are being added one at a time.
 
