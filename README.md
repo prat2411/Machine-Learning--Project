@@ -23,6 +23,9 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Association rules | [Eclat](association-rules/eclat) | The most frequent product pairs, ranked by support |
 | Reinforcement learning | [Upper confidence bound](reinforcement-learning/upper-confidence-bound) | Picks the best of 10 ads from click feedback (2,178 clicks) |
 | Reinforcement learning | [Thompson sampling](reinforcement-learning/thompson-sampling) | Same ad problem with Bayesian sampling (about 2,600 clicks) |
+| Dimensionality reduction | [PCA](dimensionality-reduction/principal-component-analysis) | 13 wine features down to 2, then classify the segment (97.2%) |
+| Dimensionality reduction | [LDA](dimensionality-reduction/linear-discriminant-analysis) | Same wine task with LDA (100%) |
+| Dimensionality reduction | [Kernel PCA](dimensionality-reduction/kernel-pca) | Same wine task with RBF kernel PCA (100%) |
 
 More projects are being added one at a time.
 
