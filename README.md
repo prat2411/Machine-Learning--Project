@@ -14,6 +14,9 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Classification | [Logistic regression](classification/logistic-regression) | Will a user buy after seeing an ad? (89% accuracy) |
 | Classification | [K-nearest neighbors](classification/k-nearest-neighbors) | Same ad-purchase task with KNN (93% accuracy) |
 | Classification | [Support vector machine](classification/support-vector-machine) | Same task with a linear SVM (90% accuracy) |
+| Classification | [Kernel SVM](classification/kernel-svm) | Same task with an RBF-kernel SVM (93% accuracy) |
+| Classification | [Naive Bayes](classification/naive-bayes) | Same task with Gaussian naive Bayes (90% accuracy) |
+| Classification | [Decision tree classification](classification/decision-tree-classification) | Same task with a decision tree (91% accuracy) |
 
 More projects are being added one at a time.
 
