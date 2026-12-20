@@ -30,8 +30,7 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Boosting | [XGBoost](model-selection-boosting/xgboost) | Benign vs. malignant tumours (97.1% accuracy) |
 | NLP | [Review sentiment (bag of words)](natural-language-processing/bag-of-words-sentiment) | Positive vs. negative restaurant reviews with NLTK and naive Bayes (73%) |
 | Deep learning | [Artificial neural network](deep-learning/artificial-neural-network) | Bank customer churn with a Keras ANN (~86%) |
-
-More projects are being added one at a time.
+| Deep learning | [Convolutional neural network](deep-learning/convolutional-neural-network) | Cats vs. dogs image classifier with Keras (78.7%) |
 
 ## Run locally
 
