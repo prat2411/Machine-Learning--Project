@@ -17,6 +17,8 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Classification | [Kernel SVM](classification/kernel-svm) | Same task with an RBF-kernel SVM (93% accuracy) |
 | Classification | [Naive Bayes](classification/naive-bayes) | Same task with Gaussian naive Bayes (90% accuracy) |
 | Classification | [Decision tree classification](classification/decision-tree-classification) | Same task with a decision tree (91% accuracy) |
+| Clustering | [K-means clustering](clustering/k-means-clustering) | Five mall customer segments by income and spending |
+| Clustering | [Hierarchical clustering](clustering/hierarchical-clustering) | The same segments found with a dendrogram and Ward linkage |
 
 More projects are being added one at a time.
 
