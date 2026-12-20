@@ -26,6 +26,8 @@ Hands-on machine learning notebooks in Python and scikit-learn, one folder per t
 | Dimensionality reduction | [PCA](dimensionality-reduction/principal-component-analysis) | 13 wine features down to 2, then classify the segment (97.2%) |
 | Dimensionality reduction | [LDA](dimensionality-reduction/linear-discriminant-analysis) | Same wine task with LDA (100%) |
 | Dimensionality reduction | [Kernel PCA](dimensionality-reduction/kernel-pca) | Same wine task with RBF kernel PCA (100%) |
+| Model selection | [Grid search](model-selection-boosting/grid-search) | Tune an SVM with GridSearchCV and 10-fold cross-validation |
+| Boosting | [XGBoost](model-selection-boosting/xgboost) | Benign vs. malignant tumours (97.1% accuracy) |
 
 More projects are being added one at a time.
 
